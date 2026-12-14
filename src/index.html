@@ -99,6 +99,19 @@
   .faq details[open] summary::after { transform: rotate(-135deg); margin-top: -2px; }
   .faq details p { margin: 0 0 16px; color: var(--sub); font-size: 15px; }
   footer { color: var(--muted); font-size: 12px; text-align: center; margin-top: 28px; }
+  /* 오너노트 연결 배너 */
+  .used { display: flex; flex-direction: column; align-items: flex-start; position: relative; overflow: hidden;
+    margin-top: 16px; padding: 24px 22px; border-radius: 22px; text-decoration: none; color: #fff;
+    background: linear-gradient(135deg, #1e1b4b 0%, #3730a3 60%, #4f46e5 100%); box-shadow: var(--shadow); }
+  .used:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+  .used > * { position: relative; z-index: 1; }
+  .used-tag { font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 99px; background: rgba(255,255,255,.16); }
+  .used strong { font-size: 21px; line-height: 1.4; font-weight: 800; letter-spacing: -0.03em; margin-top: 12px; }
+  .used-sub { font-size: 14px; color: #e0e7ff; margin-top: 6px; }
+  .used-btn { margin-top: 18px; padding: 11px 18px; border-radius: 12px; background: #fff; color: #312e81; font-size: 15px; font-weight: 800; }
+  .used svg { position: absolute; z-index: 0; right: -18px; bottom: 14px; width: 170px; fill: none; stroke: #fff; opacity: .22;
+    stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; transition: transform .25s; }
+  .used:hover svg { transform: translateX(-10px); }
   /* 형제 사이트 연결 카드 */
   .sib { display: grid; gap: 8px; }
   .sib a { display: flex; align-items: center; gap: 12px; background: var(--soft); border-radius: 14px; padding: 13px 14px; text-decoration: none; color: var(--text); }
@@ -191,6 +204,14 @@
     <a class="cta" href="/offers?c=quote">실제 견적 비교 상담 받기</a>
     <p class="note">이 계산은 같은 조건에서 방식별 차이를 보여 주는 어림값이에요. 실제 견적은 차종 할인·프로모션, 신용도, 약정 주행거리, 보증금 조건에 따라 크게 달라요. 리스는 보험료를 직접 내고 자동차세는 리스료에 들어 있다고 가정했고, 렌트는 보험료(입력한 보험료의 80% 수준으로 어림)와 자동차세가 월 요금에 들어 있다고 가정했어요. 할부는 취득세 7%를 처음에 낸다고 계산했어요.</p>
   </section>
+
+  <a class="used" href="https://owner-note.pages.dev/?ref=rentlease">
+    <span class="used-tag">중고차도 생각 중이라면</span>
+    <strong>국산 대형 세단,<br>중고 매물 영상으로 먼저 보기</strong>
+    <span class="used-sub">G80 · 그랜저 · K9 매물 영상과 유지비 계산</span>
+    <span class="used-btn">오너노트 둘러보기 →</span>
+    <svg viewBox="0 0 120 48" aria-hidden="true"><path d="M6 36v-8l10-3 12-13h44l18 13 20 4v7h-8"/><path d="M26 36h56M28 25h62M50 12v13"/><circle cx="18" cy="37" r="7"/><circle cx="92" cy="37" r="7"/></svg>
+  </a>
 
   <section class="card">
     <h2>나에게 맞는 방식은?</h2>
